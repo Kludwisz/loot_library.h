@@ -1,3 +1,5 @@
+## Archive - use xpple/cubiomes for up-to-date arbitrary loot tables
+
 # loot_library.h
 A C library for emulating Minecraft loot table generation.
 
